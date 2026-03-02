@@ -19,6 +19,5 @@
 <img width="591" height="278" alt="image" src="https://github.com/user-attachments/assets/0e1eb9fc-326a-42d9-834f-7607946b7684" />
 
 
-<img width="591" height="278" alt="image" src="https://github.com/user-attachments/assets/5ff9fcd0-3766-436e-88a2-8805074bbc83" />
 
 
